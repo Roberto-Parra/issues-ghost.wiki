@@ -8,5 +8,7 @@
 
 Entorno:
 
-- Ghost version: 3.41.1
-- Ghost-CLI version: 1.19.
+- **Ghost version**: 3.41.1
+- **Ghost-CLI version**: 1.19.2
+- **Node.js**: v12.22.1
+
