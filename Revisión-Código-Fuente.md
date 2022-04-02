@@ -1,11 +1,12 @@
  Al revisar se identificó que ocupan las siguientes tecnologías:
 
 - JavaScript/TypeScript
-- Node.js
+- [Node.js](https://nodejs.org/es/)
 - [Ember.js](https://emberjs.com)
-- express.js
-- Sqlite /Mysql 
-- Bookshels.js ORM
+- [express.js](https://expressjs.com/es/)
+- [Sqlite](https://www.sqlite.org/index.html) Para local
+- [Mysql](https://www.mysql.com/) Para producción
+- [Bookshels.js](https://bookshelfjs.org/)
 
 La arquitectura por detrás es MVVM
 
