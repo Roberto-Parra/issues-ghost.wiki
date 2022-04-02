@@ -1,17 +1,11 @@
 #### Funcionalidades
 * [Funcionalidades](Funcionalidades)
 
-#### Revisión Código Fuente
+#### Revisiones
 * [Revisión Código Fuente](Revisión-Código-Fuente)
-
-#### Revisión Interfaz Ghost
 * [Revisión Interfaz Ghost](Revisión-Interfaz-Ghost)
-
-#### Revisión Funcionalidades
 * [Revisión Funcionalidades](Revisión-Funcionalidades)
 
-#### Modelo Dominio
-* [Modelo Dominio](Modelo-Dominio)
-
-#### Modelo GUI
+#### Modelos
 * [Modelo GUI](Modelo-GUI)
+* [Modelo Dominio](Modelo-Dominio)
