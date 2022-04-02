@@ -13,11 +13,13 @@
 - **Node.js**: v12.22.1
 
 ### Instalación en local
-`
-nvm install 12.22.1
-take ghost
-ghost install 3.41.1 local --force
-`
+```
+> nvm install 12.22.1 //versión de node necesaria para ghost 3.41.1
+
+> take ghost
+
+> ghost install 3.41.1 local --force
+```
 
 http://localhost:2368/ghost/
 
