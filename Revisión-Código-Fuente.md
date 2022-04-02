@@ -4,8 +4,8 @@
 - [Node.js](https://nodejs.org/es/)
 - [Ember.js](https://emberjs.com)
 - [express.js](https://expressjs.com/es/)
-- [Sqlite](https://www.sqlite.org/index.html) Para local
-- [Mysql](https://www.mysql.com/) Para producción
+- [Sqlite](https://www.sqlite.org/index.html) db para uso local
+- [Mysql](https://www.mysql.com/) db para producción
 - [Bookshels.js](https://bookshelfjs.org/)
 
 La arquitectura por detrás es MVVM
