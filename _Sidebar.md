@@ -9,3 +9,9 @@
 
 #### Revisión Funcionalidades
 * [Revisión Funcionalidades](Revisión-Funcionalidades)
+
+#### Modelo Dominio
+* [Modelo Dominio](Modelo-Dominio)
+
+#### Modelo GUI
+* [Modelo GUI](Modelo-GUI)
