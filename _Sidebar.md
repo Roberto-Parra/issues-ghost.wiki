@@ -7,5 +7,5 @@
 #### Revisión Interfaz Ghost
 * [Revisión Interfaz Ghost](Revisión-Interfaz-Ghost)
 
-#### Revisión Interfaz Ghost
-* [Revisión Interfaz Ghost](Revisión-Interfaz-Ghost)
+#### Revisión Funcionalidades
+* [Revisión Funcionalidades](Revisión-Funcionalidades)
