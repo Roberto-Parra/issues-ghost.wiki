@@ -1,3 +1,11 @@
+### Funcionalidades
+
+| id  | Funcionalidad | Descripción |
+|-----|---------------|-------------|
+| F01 |    Crear/Editar Usuarios Staff           | Esta funcionalidad permite registrar a los usuarios del staff             |
+| F02 |    Crear/Editar Post           |  Esta funcionalidad permite añadir un nuevo post con variados plugins           |
+| F03 |    Publicar un Post           | Con esta funcionalidad se puede publicar en el momento un post            |
+
 ### Funcionalidades Usuarios 
 - Crear/Editar Usuarios Staff
 
