@@ -9,6 +9,10 @@
 * [Revisión Interfaz Ghost](Revisión-Interfaz-Ghost)
 * [Revisión Funcionalidades](Revisión-Funcionalidades)
 
+### Pruebas Exploratorias
+* [Inventario de Pruebas]()
+* [Documentación Pruebas]()
+
 #### Modelos
 * [Modelo GUI](Modelo-GUI)
 * [Modelo Dominio](Modelo-Dominio)
