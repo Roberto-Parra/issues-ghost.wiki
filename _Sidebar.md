@@ -1,17 +1,11 @@
 #### Home
 * [Home](Home)
 
-#### Funcionalidades
-* [Funcionalidades](Funcionalidades)
-
-#### Revisiones
-* [Revisión Código Fuente](Revisión-Código-Fuente)
-* [Revisión Interfaz Ghost](Revisión-Interfaz-Ghost)
-* [Revisión Funcionalidades](Revisión-Funcionalidades)
-
 ### Pruebas Exploratorias
-* [Inventario de Pruebas]()
-* [Documentación Pruebas]()
+* [Descripción Funcionalidades](Funcionalidades)
+* [Revisión Código Fuente](Revisión-Código-Fuente)
+* [Inventario de Pruebas](Revisión-Funcionalidades)
+* [Documentación Pruebas](Revisión-Interfaz-Ghost)
 
 #### Modelos
 * [Modelo GUI](Modelo-GUI)
