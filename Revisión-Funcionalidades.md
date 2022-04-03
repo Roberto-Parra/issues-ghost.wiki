@@ -1,1 +1,7 @@
-### Pruebas Realizadas
+### Inventario Pruebas
+
+| Identificador de la prueba | Fecha  (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados  (Id de las incidencias) |
+|----------------------------|---------------------|--------------|---------------|---------------------------------|---------------------------------------------|----------------------|-----------------------------|----------------------------------------------|
+| F01                        |                     |              |               |                                 |                                             |                      |                             |                                              |
+| F02                        |                     |              |               |                                 |                                             |                      |                             |                                              |
+| F03                        |                     |              |               |                                 |                                             |                      |                             |                                              |
