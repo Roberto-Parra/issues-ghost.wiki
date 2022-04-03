@@ -6,7 +6,7 @@
 - [express.js](https://expressjs.com/es/)
 - [Sqlite](https://www.sqlite.org/index.html) db para uso local
 - [Mysql](https://www.mysql.com/) db para producción
-- [Bookshels.js](https://bookshelfjs.org/)
+- [Bookshels.js](https://bookshelfjs.org/) ORM
 
 La arquitectura por detrás es MVVM
 
