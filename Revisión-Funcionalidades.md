@@ -1,5 +1,9 @@
 ### Inventario Pruebas
 
+|Aplicacion bajo pruebas (APB)| Ghost|
+|----------------------------|----------------------------|
+
+
 | Identificador de la prueba | Fecha  (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados  (Id de las incidencias) |
 |----------------------------|---------------------|--------------|---------------|---------------------------------|---------------------------------------------|----------------------|-----------------------------|----------------------------------------------|
 | P001                        | 03/04/2022                    |Roberto-Parra              | Crear Usuario Staff              | Func.                                | Positivo                                            | Crear nuevo administrador                     | https://youtu.be/fFuIso7ySQQ                            | [#1](https://github.com/Roberto-Parra/issues-ghost/issues/1)                                             |
