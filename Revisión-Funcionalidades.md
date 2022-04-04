@@ -3,7 +3,7 @@
 |Aplicacion bajo pruebas (APB)| Ghost|
 |----------------------------|---------------------|
 |**Version/Hash commit**|3.41.1| 
-|**Ambiente de pruebas**|En el caso de una app web:< Google Chrome, 100,0,4896,60, 64 bits y 1440 x 900 (16:10), Ubuntu 20.04.4, Mac Os 12.3>|
+|**Ambiente de pruebas**|< Google Chrome, 100,0,4896,60, 64 bits y 1440 x 900 (16:10), Ubuntu 20.04.4, Mac Os 12.3> < Google Chrome, 98.0.4758.102, 64 bits y 3440 x 1440 (21:9), Mac Os 12.3>|
 
 
 ### Escenarios de pruebas ejecutados
