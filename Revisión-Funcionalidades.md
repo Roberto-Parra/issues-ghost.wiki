@@ -6,6 +6,8 @@
 |**Ambiente de pruebas**|En el caso de una app web:< Google Chrome, 100,0,4896,60, 64 bits y 1440 x 900 (16:10), Ubuntu 20.04.4>|
 
 
+### Escenarios de pruebas ejecutados
+
 | Identificador de la prueba | Fecha  (dd/mm/aaaa) | Autor/Tester | Funcionalidad | Requerimiento (Func., No func.) | Tipo de escenario (Positivo, Negativo, Mix) | Nombre del escenario | Enlace a video de la prueba | Errores encontrados  (Id de las incidencias) |
 |----------------------------|---------------------|--------------|---------------|---------------------------------|---------------------------------------------|----------------------|-----------------------------|----------------------------------------------|
 | P001                        | 03/04/2022                    |Roberto-Parra              | Crear Usuario Staff              | Func.                                | Positivo                                            | Crear nuevo administrador                     | https://youtu.be/fFuIso7ySQQ                            | [#1](https://github.com/Roberto-Parra/issues-ghost/issues/1)                                             |
